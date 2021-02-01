@@ -12,3 +12,26 @@ Levytila | 20 GB
 Verkkokortti | NAT
 Kytketyt laitteet | USB-ohjain, äänikortti, tulostin, näyttö
 Asennusmedia | `I:\lnx\CentOS\CentOS-8.3.2011-x86_64-dvd1.iso` (I:-asema `\\10.30.66.20\image`)
+
+# Centos-käyttöjärjestelmä
+Virtuaalikoneeseen asennettiin CentOS 8 seuraavin asetuksin:
+
+| Asetus | Arvo 
+|---|---|
+Maa-asetus | Suomi
+Näppäimistö | suomalainen
+Pääkäyttötunnus | Root, salasana Q2werty
+Aikavyöhyvke | Helsinki ( GMT + 2 h)
+Verkkokortti | Ethernet (ens33), DHCP käytössä
+Ensimmäinen käyttäjä | mikav, salasana Q2werty
+
+Muut asetukset käyttöjärjestelmän oletuksin.
+
+## Virtuaaliset laiteohjimet
+Laiteohjaimet asennettiin virtuaalikoneeseen Open VMTools:n avulla Asennusohjeet löytyvät [VMWaren ohjesivustosta](https://docs.vmware.com/en/VMware-Tools/11.2.0/com.vmware.vsphere.vmwaretools.doc/GUID-C48E1F14-240D-4DD1-8D4C-25B6EBE4BB0F.html).
+
+Open VM Tools asennetaan graafisella käyttöliittymällä varustettuun koneeseen seuraavasti:
+
+```shell
+sudo yum install open-vm-tools-desktop
+```
