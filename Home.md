@@ -37,3 +37,13 @@ sudo yum install open-vm-tools-desktop
 ```
 Open VMTools asennetaan oletuksena käyttöjärjestelmän aennuksen yhteydessä. Komennon suorittaminen mahdollistaa asennuksen tarkistamisen ja tarvittaessa päivittämisen.
 
+## Sovellusten asennukset
+### Microsoft Teams
+Sovellus asennettiin terminaalista pääkäyttäjänä `su`-komennolla:
+
+```shell
+cd /tmp
+wget https://packages.microsoft.com/yumrepos/ms-teams/teams-1.3.00.5153-1.x86_64.rpm
+dnf install teams-1.3.00.5153-1.x86_64.rpm
+```
+
