@@ -35,3 +35,5 @@ Open VM Tools asennetaan graafisella käyttöliittymällä varustettuun koneesee
 ```shell
 sudo yum install open-vm-tools-desktop
 ```
+Open VMTools asennetaan oletuksena käyttöjärjestelmän aennuksen yhteydessä. Komennon suorittaminen mahdollistaa asennuksen tarkistamisen ja tarvittaessa päivittämisen.
+
