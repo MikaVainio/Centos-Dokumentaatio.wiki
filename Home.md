@@ -30,7 +30,9 @@ Muut asetukset käyttöjärjestelmän oletuksin.
 ## Kielen muutos
 Käyttöjärjestelmän näyttökieleksi on muutettu englanti (US), näppäimistö ja esitystapa jätettiin suomen kieliseksi. 
 
-## Virtuaaliset laiteohjimet
+![Kielen vaihtaminen asetuksista](https://github.com/MikaVainio/Centos-Dokumentaatio/blob/main/Screenshot%20from%202021-02-02%2013-58-36.png)
+
+## Virtuaaliset laiteohjaimet
 Laiteohjaimet asennettiin virtuaalikoneeseen Open VMTools:n avulla Asennusohjeet löytyvät [VMWaren ohjesivustosta](https://docs.vmware.com/en/VMware-Tools/11.2.0/com.vmware.vsphere.vmwaretools.doc/GUID-C48E1F14-240D-4DD1-8D4C-25B6EBE4BB0F.html).
 
 Open VM Tools asennetaan graafisella käyttöliittymällä varustettuun koneeseen seuraavasti:
