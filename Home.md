@@ -27,6 +27,9 @@ Ensimmäinen käyttäjä | mikav, salasana Q2werty
 
 Muut asetukset käyttöjärjestelmän oletuksin.
 
+## Kielen muutos
+Käyttöjärjestelmän näyttökieleksi on muutettu englanti (US), näppäimistö ja esitystapa jätettiin suomen kieliseksi. 
+
 ## Virtuaaliset laiteohjimet
 Laiteohjaimet asennettiin virtuaalikoneeseen Open VMTools:n avulla Asennusohjeet löytyvät [VMWaren ohjesivustosta](https://docs.vmware.com/en/VMware-Tools/11.2.0/com.vmware.vsphere.vmwaretools.doc/GUID-C48E1F14-240D-4DD1-8D4C-25B6EBE4BB0F.html).
 
