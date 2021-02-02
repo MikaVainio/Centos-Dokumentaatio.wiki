@@ -47,3 +47,18 @@ wget https://packages.microsoft.com/yumrepos/ms-teams/teams-1.3.00.5153-1.x86_64
 dnf install teams-1.3.00.5153-1.x86_64.rpm
 ```
 
+### Libre Office
+Koneeseen asennettiin Libre Office -paketista seuraavt ohjelmat:
+1. Write-tekstinkäsittely
+2. Calc-taulukkolaskenta
+3. Impress-esitysgrafiikka
+
+## Verkkoasetukset
+Koneessa on yksi Ethernet-verkkokortti VMWaren NAT-vekkoon kytkettynä
+
+| Asetus | Arvo |
+|---|---|
+MAC-osoite | 00:0C:29:8D:6D:72
+IP-osoite | 192.168.196.140 (DHCP)
+Reititin (oletus yhdyskäytävä) | 192.168.196.2
+DNS-palvelin | 192.168.196.2
